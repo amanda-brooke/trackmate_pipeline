@@ -1,0 +1,17 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Pipeline outputs (derived data — regenerate from CSVs)
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Notebooks — kept local only; output cells contain unpublished data.
+# Re-include once results are published (or strip outputs first).
+notebooks/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
